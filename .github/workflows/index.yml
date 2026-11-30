@@ -18,6 +18,7 @@ jobs:
         uses: ExaDev/repo-index@v1
         with:
           owner: Mearman
+          authors: Mearman
           output-paths: README.md
       - if: steps.index.outputs.changed == 'true'
         run: |
